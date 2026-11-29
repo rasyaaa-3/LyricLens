@@ -1,0 +1,29 @@
+name: lyriclens
+description: Pencari lirik lagu dengan chart populer, video resmi, romanisasi aksara non-latin, dan favorit offline.
+publish_to: 'none'
+version: 1.2.0+3
+
+environment:
+  sdk: ">=3.6.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  dio: ^5.7.0                  # HTTP client (iTunes, Apple chart, LRCLIB, YouTube)
+  sqflite: ^2.4.1              # SQLite: favorit, cache lirik, cache video
+  path: ^1.9.0
+  shared_preferences: ^2.3.3   # riwayat pencarian
+  provider: ^6.1.2             # state management
+  cached_network_image: ^3.4.1 # cache cover & thumbnail
+  google_fonts: ^6.2.1         # Plus Jakarta Sans
+  romanize: ^0.0.3             # romanisasi Jepang/Korea/Mandarin/Rusia/Arab/Ibrani
+  url_launcher: ^6.3.1         # buka video di aplikasi YouTube
+  web: ^1.1.0                  # JSONP untuk iTunes API di versi web
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
